@@ -2,6 +2,14 @@
 
 All notable changes to `k-config-diff` follow [SemVer 2.0.0](https://semver.org/) and the K ecosystem versioning policy.
 
+## [0.3.0] - 2026-12-21
+
+### Added
+- Added `kind_name`, `count_kind`, `find_change`, and `has_changes` to `config_diff`.
+
+### Changed
+- Inlined `check_rows` and eliminated redundant `Entry` struct copies in `diff_keys`.
+
 ## [0.2.2] - 2026-12-21
 
 ### Performance & Verification

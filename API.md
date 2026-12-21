@@ -3,8 +3,12 @@
 建议导入名为 `config_diff`。以下为讨论用伪签名，未承诺 K ABI。
 
 ```text
-diff_keys(input, options) -> Result
-diff_diagnostic(error) -> Diagnostic
+kind_name(kind) -> const u8[:]
+count_kind(changes, kind) -> i64
+find_change(changes, key) -> i64
+has_changes(old, current, sources) -> bool
+diff_keys(old, current, sources, out, err) -> i64
+diff_diagnostic(rc) -> const u8[:]
 ```
 
 | 契约 | 含义 |
